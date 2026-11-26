@@ -1,0 +1,1 @@
+Copia aquí tus archivos products.csv y clients.csv (los del proyecto ETL).

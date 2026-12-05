@@ -1,1 +1,2 @@
-Copia aquí tus archivos products.csv y clients.csv (los del proyecto ETL).
+Copia aquí tus archivos del proyecto ETL:
+products.csv, clients.csv, surveys_part1.csv, web_reviews.csv y social_comments.csv
